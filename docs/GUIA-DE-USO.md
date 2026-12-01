@@ -107,7 +107,8 @@ Aquí editas todo lo que no es el menú:
 - Usa fotos reales de tus productos: venden más que las de stock.
 - Revisa precios cuando cambien tus costos; el carrito siempre usa el precio actual.
 - No compartas tu contraseña; si alguien más te ayuda, crea otro usuario administrador en Supabase y agrégalo a la tabla `admins` (ver README).
-- El plan gratuito de Supabase pausa el proyecto si pasa **una semana sin visitas**; basta con entrar a supabase.com y reanudarlo. Con visitas normales no ocurre.
+- El plan gratuito de Supabase pausa el proyecto tras unos días sin actividad. Para evitarlo, el workflow **Mantener activa la base de datos** (pestaña *Actions* de GitHub) consulta la base lunes, miércoles y viernes. Si GitHub te manda un correo de que falló, entra a supabase.com y pulsa **Restore project**.
+- GitHub desactiva las tareas programadas si el repositorio pasa **60 días sin cambios** y te avisa por correo. Si te llega ese aviso, entra a *Actions*, abre el workflow y pulsa **Enable workflow**.
 
 ## 7. Modo demostración
 
